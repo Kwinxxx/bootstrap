@@ -1,0 +1,69 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.bg-cream {
+    background-color: #faf7f0;
+}
+
+.bg-powder {
+    background-color: #f5ece0;
+}
+
+.bg-bluegray {
+    background-color: #e3edf2;
+}
+
+.bg-olive {
+    background-color: #f0ebd8;
+}
+
+.bg-accent {
+    background-color: #e6a493;
+}
+
+.btn-accent {
+    background-color: #e6a493;
+    color: #ffffff;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-accent:hover {
+    background-color: #d18978;
+}
+
+.progress-bar-accent {
+    background-color: #e6a493;
+}
+
+.progress-thin {
+    height: 8px;
+}
+
+.card-hover {
+    transition: background-color 0.3s ease;
+}
+
+.card-hover:hover {
+    background-color: #e3edf2 !important;
+}
+
+.gallery-hover {
+    transition: opacity 0.3s ease;
+}
+
+.gallery-hover:hover {
+    opacity: 0.75;
+}
+
+.nav-tabs .nav-link.active {
+    color: #e6a493;
+    border-bottom: 2px solid #e6a493;
+    font-weight: 600;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #e6a493;
+    border-bottom-color: #e6a493;
+}
